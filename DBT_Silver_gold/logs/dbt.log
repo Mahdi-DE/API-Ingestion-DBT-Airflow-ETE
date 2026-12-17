@@ -1,0 +1,126 @@
+[0m18:09:18.728587 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE6FEA4B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE6FE8EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE71B1D90>]}
+
+
+============================== 18:09:19.275299 | af483d29-fc96-422b-903d-f3a7fa70853a ==============================
+[0m18:09:19.275299 [info ] [MainThread]: Running with dbt=1.12.8
+[0m18:09:19.275299 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m18:09:47.814807 [debug] [MainThread]: Starter project path: C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\.venv\Lib\site-packages\dbt\include\starter_project
+[0m18:09:47.970797 [info ] [MainThread]: Setting up your profile.
+[0m18:12:06.714825 [info ] [MainThread]: Profile dbt_silver_gold_in written to C:\Users\PC\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m18:12:06.766080 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m18:12:06.769000 [info ] [MainThread]: dbt version: 1.12.8
+[0m18:12:06.773943 [info ] [MainThread]: python version: 3.12.13
+[0m18:12:06.776192 [info ] [MainThread]: python path: C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\.venv\Scripts\python.exe
+[0m18:12:06.781742 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m18:12:07.000198 [info ] [MainThread]: Using profiles dir at C:\Users\PC\.dbt
+[0m18:12:07.000198 [info ] [MainThread]: Using profiles.yml file at C:\Users\PC\.dbt\profiles.yml
+[0m18:12:07.000198 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\dbt_silver_gold_in\dbt_project.yml
+[0m18:12:07.050192 [info ] [MainThread]: adapter type: postgres
+[0m18:12:07.054417 [info ] [MainThread]: adapter version: 1.11.0
+[0m18:12:07.508068 [info ] [MainThread]: Configuration:
+[0m18:12:07.521895 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:12:07.521895 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m18:12:07.521895 [info ] [MainThread]: Required dependencies:
+[0m18:12:07.521895 [debug] [MainThread]: Executing "git --help"
+[0m18:12:07.738355 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:12:07.738355 [debug] [MainThread]: STDERR: "b''"
+[0m18:12:07.738355 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:12:07.738355 [info ] [MainThread]: Connection:
+[0m18:12:07.738355 [info ] [MainThread]:   host: localhost
+[0m18:12:07.748310 [info ] [MainThread]:   port: 5433
+[0m18:12:07.748310 [info ] [MainThread]:   user: postgres
+[0m18:12:07.748310 [info ] [MainThread]:   database: fx_rates_dev
+[0m18:12:07.755607 [info ] [MainThread]:   schema: silver
+[0m18:12:07.757604 [info ] [MainThread]:   connect_timeout: 10
+[0m18:12:07.759595 [info ] [MainThread]:   role: None
+[0m18:12:07.762605 [info ] [MainThread]:   search_path: None
+[0m18:12:07.764613 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:12:07.766612 [info ] [MainThread]:   sslmode: None
+[0m18:12:07.769605 [info ] [MainThread]:   sslcert: None
+[0m18:12:07.771604 [info ] [MainThread]:   sslkey: None
+[0m18:12:07.772606 [info ] [MainThread]:   sslrootcert: None
+[0m18:12:07.778141 [info ] [MainThread]:   application_name: dbt
+[0m18:12:07.778141 [info ] [MainThread]:   autocommit: False
+[0m18:12:07.778141 [info ] [MainThread]:   retries: 1
+[0m18:12:07.789877 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:12:09.928265 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:12:16.573607 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:12:16.580805 [debug] [MainThread]: On debug: select 1 as id
+[0m18:12:16.580805 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:12:16.963365 [debug] [MainThread]: SQL status: SELECT 1 in 0.387 seconds
+[0m18:12:16.972781 [debug] [MainThread]: On debug: Close
+[0m18:12:16.974804 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m18:12:16.976822 [info ] [MainThread]: [32mAll checks passed![0m
+[0m18:12:16.979376 [info ] [MainThread]: Your new dbt project "dbt_silver_gold_in" was created!
+Initialized new project in C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\dbt_silver_gold_in\dbt_silver_gold_in
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:12:16.986261 [debug] [MainThread]: Command `dbt init` succeeded at 18:12:16.983652 after 179.49 seconds
+[0m18:12:16.988308 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:12:16.990311 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE54D7380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE7076F30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE4D03410>]}
+[0m18:12:16.993325 [debug] [MainThread]: Flushing usage events
+[0m18:12:17.917902 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:22:04.762054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D2FC64140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D2DD83620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D2D0B5430>]}
+
+
+============================== 20:22:04.786768 | 4b09112a-dfe2-46c9-b7f1-cf2fafc6ed5a ==============================
+[0m20:22:04.786768 [info ] [MainThread]: Running with dbt=1.12.8
+[0m20:22:04.791545 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m20:22:04.793569 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:22:04.797615 [debug] [MainThread]: Command `dbt run` failed at 20:22:04.797615 after 1.03 seconds
+[0m20:22:04.799639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D2D8ED820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D2E0AB9B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D2FC64140>]}
+[0m20:22:04.801983 [debug] [MainThread]: Flushing usage events
+[0m20:22:05.418173 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:15:04.977933 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029F54287D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029F521F6480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029F54287CE0>]}
+
+
+============================== 09:15:04.994134 | 09266abe-d308-4512-9026-5415e8442e8d ==============================
+[0m09:15:04.994134 [info ] [MainThread]: Running with dbt=1.12.8
+[0m09:15:05.010316 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m09:15:05.010316 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:15:05.018076 [debug] [MainThread]: Command `dbt run` failed at 09:15:05.018076 after 1.08 seconds
+[0m09:15:05.021064 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029F55EAA5A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029F55D17290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029F55F03F80>]}
+[0m09:15:05.021064 [debug] [MainThread]: Flushing usage events
+[0m09:15:05.779265 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:15:30.099751 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C9B7C3B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C97D2D670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C9B60A030>]}
+
+
+============================== 09:15:30.115458 | 90268018-6371-4fa0-ad27-60ecfea12007 ==============================
+[0m09:15:30.115458 [info ] [MainThread]: Running with dbt=1.12.8
+[0m09:15:30.115458 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m09:15:30.264203 [info ] [MainThread]: dbt version: 1.12.8
+[0m09:15:30.270344 [info ] [MainThread]: python version: 3.12.13
+[0m09:15:30.270344 [info ] [MainThread]: python path: C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\.venv\Scripts\python.exe
+[0m09:15:30.270344 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m09:15:31.033783 [info ] [MainThread]: Using profiles dir at C:\Users\PC\.dbt
+[0m09:15:31.033783 [info ] [MainThread]: Using profiles.yml file at C:\Users\PC\.dbt\profiles.yml
+[0m09:15:31.033783 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\PC\Desktop\ECB_API_ETE\DBT_Silver_gold\dbt_project.yml
+[0m09:15:31.033783 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m09:15:31.045659 [debug] [MainThread]: Command `dbt debug` failed at 09:15:31.045659 after 1.56 seconds
+[0m09:15:31.048426 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C9B143B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C9D39D700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C9D39FA10>]}
+[0m09:15:31.048426 [debug] [MainThread]: Flushing usage events
+[0m09:15:31.630841 [debug] [MainThread]: An error was encountered while trying to flush usage events

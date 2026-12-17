@@ -1,0 +1,22 @@
+version: 2
+sources:
+  - name: bronze
+    schema: bronze
+    tables:
+      - name: ecb_fx_structured
+        columns:
+          - name: currency
+            data_tests:
+              - not_null
+              - accepted_values:
+                  values: ['NOK', 'SEK', 'PLN', 'RON', 'DKK', 'CZK']
+          - name: currency_denom
+            data_tests:
+              - not_null
+              - accepted_values:
+                  arguments:
+                    values: ['EUR']
+          - name: obs_value
+            data_tests:
+              - not_null
+              - positive_value
